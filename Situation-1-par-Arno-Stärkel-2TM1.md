@@ -12,6 +12,10 @@ La page blog.woodytoys.lab est accessible avec la commande links sans aucun prob
 
 ![Capture d'écran 2024-12-11 131223](https://github.com/user-attachments/assets/81bb5fb3-7901-4b82-808c-f2aff4adea17)
 
+# Collecte des symptômes : 
+
+
+
 
 
 
