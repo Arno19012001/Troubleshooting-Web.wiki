@@ -64,6 +64,10 @@ L'erreur se trouve dans le fichier de configuration du virtual host blog.woodyto
 
 Il suffit de modifier la configuration du fichier de configuration avec la commande ```nano /etc/apache2/sites-available/blog-woodytoys-lab.conf``` et de remplacer 8000 par 80 pour que le contenu attendu sur blog soit servi sur le port 80.
 
+![Capture d'écran 2024-12-11 150353](https://github.com/user-attachments/assets/c56f09bc-e10e-400a-9f6d-fadd31cf9017)
+
+
+
 
 
  
