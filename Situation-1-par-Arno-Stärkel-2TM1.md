@@ -38,7 +38,7 @@ Je fais une capture Wireshark entre le switch et le serveur web et je fais ma re
 
 ## L'outil netstat : 
 
-J'effectue un netstat -nltpu sur le serveur web.
+J'effectue un ```netstat -nltpu``` sur le serveur web.
 
 ![Capture d'écran 2024-12-11 145132](https://github.com/user-attachments/assets/8a25e27f-3d47-4c03-8b52-fa891fe19843)
 
