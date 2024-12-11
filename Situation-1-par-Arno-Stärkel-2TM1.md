@@ -22,6 +22,17 @@ Les ping vers www.woodytoys.lab et blog.woodytoys.lab ont fonctionnés.
 
 ![Capture d'écran 2024-12-11 142146](https://github.com/user-attachments/assets/9fed7135-9075-4475-bd86-ed1ad516598b)
 
+## L'outil dig : 
+
+Les dig vers www.woodytoys.lab et blog.woodytoys.lab ont fonctionnés.
+
+![Capture d'écran 2024-12-11 142442](https://github.com/user-attachments/assets/324f242e-bda2-4c6b-b900-693a8d2e7168)
+
+![Capture d'écran 2024-12-11 142537](https://github.com/user-attachments/assets/88f2d410-dde4-40ca-b84f-22b05c8a7074)
+
+
+
+
 
 
 
