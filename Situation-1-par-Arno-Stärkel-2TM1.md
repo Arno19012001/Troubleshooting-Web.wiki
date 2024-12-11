@@ -14,6 +14,15 @@ La page blog.woodytoys.lab est accessible avec la commande links sans aucun prob
 
 # Collecte des symptômes : 
 
+## L'outil ping : 
+
+Les ping vers www.woodytoys.lab et blog.woodytoys.lab ont fonctionnés.
+
+![Capture d'écran 2024-12-11 142104](https://github.com/user-attachments/assets/387c8318-5956-4bc4-98be-532186cee477)
+
+![Capture d'écran 2024-12-11 142146](https://github.com/user-attachments/assets/9fed7135-9075-4475-bd86-ed1ad516598b)
+
+
 
 
 
