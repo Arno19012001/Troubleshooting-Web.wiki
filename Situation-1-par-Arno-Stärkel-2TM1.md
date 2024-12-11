@@ -42,13 +42,27 @@ J'effectue un ```netstat -nltpu``` sur le serveur web.
 
 ![Capture d'écran 2024-12-11 145132](https://github.com/user-attachments/assets/8a25e27f-3d47-4c03-8b52-fa891fe19843)
 
-Attention !!! D'après la capture d'écran, on peut voir que le serveur Apache est en écoute sur deux ports : 80 (port standard HTTP) et 8000. Le port 80 est le port par défaut pour les connexions HTTP. Si je veux accéder à http://blog.woodytoys.lab, c'est normalement ce port qui est utilisé. Vu que le links ne renvoie pas le contenu attendu il est possible que le contenu attendu pour blog.woodytoys.lab soit servi sur le port 8000 au lieu du port 80.
+Attention !!! D'après la capture d'écran, on peut voir que le serveur Apache est en écoute sur deux ports : 80 (port standard HTTP) et 8000. Le port 80 est le port par défaut pour les connexions HTTP. Si je veux accéder à http://blog.woodytoys.lab, c'est normalement ce port qui est utilisé. Vu que le links ne renvoie pas le contenu attendu il est possible que le contenu attendu pour blog.woodytoys.lab soit servi sur le port 8000 au lieu du port 80. 
+
+Si "www" est affiché sur le port 80 et "blog" est configuré sur le port 8000, le comportement observé pourrait être dû à :
+
+Une mauvaise configuration des Virtual Hosts ou une absence de redirection ou un oubli de standardisation
 
 ## Vérification du fichier de conf du virtual host blog : 
 
 J'affiche la configuration du fichier de configuration du virtual host blog avec la commande ```cat /etc/apache2/sites-available/blog-woodytoys-lab.conf```.
 
 ![Capture d'écran 2024-12-11 144408](https://github.com/user-attachments/assets/b685d618-c481-49bb-ba64-0651f753010b)
+
+On peut voir dans le fichier que c'est le port 8000 qui est attribué au virtual host blog au lieu du 80.
+
+# Description du problème : 
+
+L'erreur se trouve dans le fichier de configuration du virtual host blog.woodytoys.lab où le port donné est le 8000 au lieu du 80.
+
+# Proposition de solution : 
+
+Il suffit de modifier la configuration du fichier de configuration avec la commande ```nano /etc/apache2/sites-available/blog-woodytoys-lab.conf``` et de remplacer 8000 par 80 pour que le contenu attendu sur blog soit servi sur le port 80.
 
 
 
