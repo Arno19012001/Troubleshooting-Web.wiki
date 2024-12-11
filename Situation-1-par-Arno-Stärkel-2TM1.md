@@ -6,3 +6,12 @@ La page www.woodytoys.lab est accessible via la commande links sans aucun probl�
 
 ![Capture d'écran 2024-12-11 130642](https://github.com/user-attachments/assets/c449ccf2-97fc-4d60-b04f-4b958c68f2b7)
 
+La page blog.woodytoys.lab est accessible avec la commande links sans aucun problème. Cependant elle ne s'affiche par normalement le mot "blog" devrait être affiché à la place de "WWW", cela indique probablement un problème dans la configuration du serveur web ou dans le contenu de la page que l'outil links tente d'afficher.
+
+![Capture d'écran 2024-12-11 131146](https://github.com/user-attachments/assets/fd399d43-ff63-44b5-8a41-5f3f3df6bdd3)
+
+![Capture d'écran 2024-12-11 131223](https://github.com/user-attachments/assets/81bb5fb3-7901-4b82-808c-f2aff4adea17)
+
+
+
+
