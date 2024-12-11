@@ -30,6 +30,13 @@ Les dig vers www.woodytoys.lab et blog.woodytoys.lab ont fonctionnés.
 
 ![Capture d'écran 2024-12-11 142537](https://github.com/user-attachments/assets/88f2d410-dde4-40ca-b84f-22b05c8a7074)
 
+## Capture Wireshark : 
+
+Je fais une capture Wireshark entre le switch et le serveur web et je fais ma requête http sur le poste direction vers le domaine blog.woodytoys.lab. On peut voir que la requête se passe sans problème. Le code 200 OK nous le confirme. 
+
+![Capture d'écran 2024-12-11 141058](https://github.com/user-attachments/assets/6eeea29f-b909-44c9-95f7-64291dc193f4)
+
+
 
 
 
