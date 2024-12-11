@@ -48,6 +48,30 @@ Si "www" est affiché sur le port 80 et "blog" est configuré sur le port 8000, 
 
 Une mauvaise configuration des Virtual Hosts ou une absence de redirection ou un oubli de standardisation
 
+## Commande apache2ctl -S
+
+J'utilise cette commande pour vérifier la configuration du serveur ce qui me donnera plus d'informations.
+
+![image](https://github.com/user-attachments/assets/c1ada16a-9ab8-4f4b-ba83-810edb7cf3cc)
+
+On peut voir que [www.woodytoys.lab](http://www.woodytoys.lab/) écoute bien sur le port 80 mais que ce n'est pas le cas de blog.woodytoys.lab, qui lui, écoute sur le port 8000. Ce n'est pas normal!
+
+Il faut donc vérifier si le site blog est configuré sur le port 8000.
+
+Cela nous apportera 2 informations si ce test réussi :
+
+-cela nous confirmera qu'il existe un virtualHost pour le site blog
+-cela nous confirmera qu'il est simplement configuré sur le mauvais port (8000 à la place du port 80)
+
+Je teste donc la connection sur le port 8000:
+
+![image](https://github.com/user-attachments/assets/d38fb4c5-db36-408f-bb05-691e624fe569)
+
+
+![image](https://github.com/user-attachments/assets/3e6a7f75-8949-480d-8b3d-cbc47035a3cb)
+
+Cela fonctionne bien ce qui confirme les hypothèses.
+
 ## Vérification du fichier de conf du virtual host blog : 
 
 J'affiche la configuration du fichier de configuration du virtual host blog avec la commande ```cat /etc/apache2/sites-available/blog-woodytoys-lab.conf```.
