@@ -42,6 +42,8 @@ J'effectue un netstat -nltpu sur le serveur web.
 
 ![Capture d'écran 2024-12-11 145132](https://github.com/user-attachments/assets/8a25e27f-3d47-4c03-8b52-fa891fe19843)
 
+Attention !!! D'après la capture d'écran, on peut voir que le serveur Apache est en écoute sur deux ports : 80 (port standard HTTP) et 8000. Le port 80 est le port par défaut pour les connexions HTTP. Si je veux accéder à http://blog.woodytoys.lab, c'est normalement ce port qui est utilisé. Vu que le links ne renvoie pas le contenu attendu il est possible que le contenu attendu pour blog.woodytoys.lab soit servi sur le port 8000 au lieu du port 80.
+
 
 
 
