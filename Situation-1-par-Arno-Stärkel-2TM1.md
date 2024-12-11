@@ -44,6 +44,13 @@ J'effectue un netstat -nltpu sur le serveur web.
 
 Attention !!! D'après la capture d'écran, on peut voir que le serveur Apache est en écoute sur deux ports : 80 (port standard HTTP) et 8000. Le port 80 est le port par défaut pour les connexions HTTP. Si je veux accéder à http://blog.woodytoys.lab, c'est normalement ce port qui est utilisé. Vu que le links ne renvoie pas le contenu attendu il est possible que le contenu attendu pour blog.woodytoys.lab soit servi sur le port 8000 au lieu du port 80.
 
+## Vérification du fichier de conf du virtual host blog : 
+
+J'affiche la configuration du fichier de configuration du virtual host blog avec la commande ```cat /etc/apache2/sites-available/blog-woodytoys-lab.conf```.
+
+
+ 
+
 
 
 
