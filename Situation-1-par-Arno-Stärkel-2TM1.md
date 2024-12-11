@@ -66,6 +66,18 @@ Il suffit de modifier la configuration du fichier de configuration avec la comma
 
 ![Capture d'écran 2024-12-11 150353](https://github.com/user-attachments/assets/c56f09bc-e10e-400a-9f6d-fadd31cf9017)
 
+Il faut pas oublier de relancer apache après avoir modifié la configuration avec ```apache2ctl restart```
+
+Je vérifie maintenant si la page blog.woodytoys.lab s'affiche correctement.
+
+![Capture d'écran 2024-12-11 152842](https://github.com/user-attachments/assets/45b8410e-a25a-42f9-990e-0c72f4206d1b)
+
+![Capture d'écran 2024-12-11 152829](https://github.com/user-attachments/assets/272cae9e-377c-446d-a66e-a7c6bdbf1f22)
+
+La page est accessible et s'affiche correctement. Le problème est donc résolu.
+
+ 
+
 
 
 
