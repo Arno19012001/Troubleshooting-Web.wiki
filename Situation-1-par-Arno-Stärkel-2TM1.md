@@ -48,6 +48,9 @@ Attention !!! D'après la capture d'écran, on peut voir que le serveur Apache e
 
 J'affiche la configuration du fichier de configuration du virtual host blog avec la commande ```cat /etc/apache2/sites-available/blog-woodytoys-lab.conf```.
 
+![Capture d'écran 2024-12-11 144408](https://github.com/user-attachments/assets/b685d618-c481-49bb-ba64-0651f753010b)
+
+
 
  
 
